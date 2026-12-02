@@ -16,7 +16,7 @@
 #
 # | Name | Student ID | Contribution |
 # |---|---|---|
-# | Gurpreet Singh Sodhi | | |
+# | Gurpreet Singh Sodhi | 2025ac05030 | |
 # | Damanjot Singh | | |
 # | Prabhjot Singh | | |
 # | Akhil Sharma | | |
